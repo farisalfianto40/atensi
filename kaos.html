@@ -88,15 +88,15 @@
       }
 
       .swatch-card:hover {
-        border-color: #a1a1aa;
+        border-color: #93c5fd;
         background-color: #ffffff;
         transform: translateY(-1px);
       }
 
       .swatch-card-active {
-        border: 2px solid #18181b;
-        background-color: #ffffff;
-        box-shadow: 0 4px 12px rgba(24, 24, 27, 0.08);
+        border: 2px solid #2563eb;
+        background-color: #eff6ff;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
       }
 
       /* ================= TABEL PRICE LIST MINIMALIS & RESPONSIF ================= */
@@ -120,7 +120,7 @@
         font-weight: 700;
         text-transform: uppercase;
         letter-spacing: 0.04em;
-        padding: 0.6rem 0.75rem;
+        padding: 0.65rem 0.85rem;
         border-bottom: 1px solid #e4e5e0;
         white-space: nowrap;
       }
@@ -148,7 +148,7 @@
       }
 
       .pricelist-table td {
-        padding: 0.55rem 0.75rem;
+        padding: 0.6rem 0.85rem;
         vertical-align: middle;
       }
 
@@ -156,14 +156,13 @@
         display: inline-flex;
         align-items: center;
         justify-content: flex-end;
-        width: 100%;
-        padding: 0.3rem 0.55rem;
-        border-radius: 0.5rem;
+        padding: 0.35rem 0.75rem;
+        border-radius: 0.55rem;
         font-variant-numeric: tabular-nums;
         font-weight: 600;
         color: #3f3f46;
         background: transparent;
-        border: 1px solid transparent;
+        border: 1.5px solid transparent;
         cursor: pointer;
         touch-action: manipulation;
         transition: all 0.15s ease;
@@ -176,74 +175,61 @@
         border-color: #bfdbfe;
       }
 
-      .price-cell-btn.cell-col-highlight {
-        background-color: #f8faff;
-        color: #18181b;
-      }
-
       .price-cell-btn.cell-price-active {
-        background-color: #2563eb;
-        color: #ffffff;
-        font-weight: 700;
+        background-color: #eff6ff;
+        color: #1d4ed8;
+        font-weight: 800;
         border-color: #2563eb;
-        box-shadow: 0 2px 6px rgba(37, 99, 235, 0.22);
+        box-shadow: 0 2px 6px rgba(37, 99, 235, 0.14);
       }
 
-      /* Penyesuaian khusus layar smartphone agar tabel Price List muat 100% tanpa scroll samping */
-      @media (max-width: 639px) {
-        .pricelist-table {
-          font-size: 11px;
-        }
-        .pricelist-table thead th {
-          font-size: 9.5px;
-          letter-spacing: 0.01em;
-          padding: 0.5rem 0.25rem;
-        }
-        .pricelist-table thead th:first-child {
-          padding-left: 0.55rem;
-        }
-        .pricelist-table thead th:last-child {
-          padding-right: 0.45rem;
-        }
-        .pricelist-table td {
-          padding: 0.45rem 0.18rem;
-        }
-        .pricelist-table td:first-child {
-          padding-left: 0.55rem;
-          line-height: 1.25;
-        }
-        .pricelist-table td:last-child {
-          padding-right: 0.35rem;
-        }
-        .price-cell-btn {
-          font-size: 10.5px;
-          padding: 0.28rem 0.25rem;
-          border-radius: 0.42rem;
-          letter-spacing: -0.02em;
-        }
-      }
-
-      .cut-pill,
+      /* ================= PILIHAN LENGAN (GAYA BIRU DENGAN BORDER BIRU) ================= */
       .sleeve-pill {
-        min-height: 44px;
+        min-height: 46px;
+        border: 1.5px solid #e4e5e0;
+        background-color: #fafaf8;
+        color: #27272a;
         touch-action: manipulation;
         transition: all 0.2s ease;
       }
 
-      .cut-pill-active,
-      .sleeve-pill-active {
-        background-color: #18181b;
-        color: #ffffff;
-        border-color: #18181b;
-        box-shadow: 0 4px 12px rgba(24, 24, 27, 0.12);
+      .sleeve-pill:hover {
+        border-color: #93c5fd;
+        background-color: #ffffff;
       }
 
+      .sleeve-pill-icon-box {
+        width: 28px;
+        height: 28px;
+        border-radius: 0.55rem;
+        background-color: #eff6ff;
+        color: #2563eb;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        shrink: 0;
+        transition: all 0.2s ease;
+      }
+
+      .sleeve-pill-active {
+        background-color: #eff6ff;
+        color: #18181b;
+        border: 2px solid #2563eb;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
+      }
+
+      .sleeve-pill-active .sleeve-pill-icon-box {
+        background-color: #2563eb;
+        color: #ffffff;
+      }
+
+      /* ================= VIEW PILL (BIRU & BORDER BIRU SAAT AKTIF) ================= */
       .view-pill {
         padding: 0.42rem 0.85rem;
         border-radius: 9999px;
         font-size: 11px;
         font-weight: 700;
-        border: 1px solid #e4e5e0;
+        border: 1.5px solid #e4e5e0;
         background-color: #fafaf8;
         color: #52525b;
         cursor: pointer;
@@ -252,40 +238,41 @@
       }
 
       .view-pill:hover {
-        border-color: #a1a1aa;
+        border-color: #93c5fd;
         color: #18181b;
         background-color: #ffffff;
       }
 
       .view-pill-active {
-        background-color: #18181b;
-        color: #ffffff;
-        border-color: #18181b;
-        box-shadow: 0 2px 8px rgba(24, 24, 27, 0.16);
+        background-color: #eff6ff;
+        color: #1d4ed8;
+        border: 2px solid #2563eb;
+        box-shadow: 0 2px 8px rgba(37, 99, 235, 0.14);
       }
 
+      /* ================= TAB SISI SABLON (GAYA KARTU BIRU + BORDER BIRU) ================= */
       .side-tab {
         text-align: left;
         padding: 0.7rem 0.8rem;
         border-radius: 0.95rem;
         border: 1.5px solid #e4e5e0;
         background-color: #fafaf8;
-        min-height: 52px;
+        min-height: 54px;
         touch-action: manipulation;
         transition: all 0.2s ease;
         cursor: pointer;
       }
 
       .side-tab:hover {
-        border-color: #a1a1aa;
+        border-color: #93c5fd;
         background-color: #ffffff;
       }
 
       .side-tab-active {
-        background-color: #18181b;
-        border-color: #18181b;
-        color: #ffffff;
-        box-shadow: 0 8px 20px rgba(24, 24, 27, 0.12);
+        background-color: #eff6ff;
+        border: 2px solid #2563eb;
+        color: #18181b;
+        box-shadow: 0 6px 16px rgba(37, 99, 235, 0.12);
       }
 
       .side-tab-title {
@@ -297,7 +284,7 @@
       }
 
       .side-tab-active .side-tab-title {
-        color: #ffffff;
+        color: #18181b;
       }
 
       .side-tab-sub {
@@ -312,7 +299,8 @@
       }
 
       .side-tab-active .side-tab-sub {
-        color: #93c5fd;
+        color: #2563eb;
+        font-weight: 700;
       }
 
       .upload-hero-box {
@@ -356,15 +344,15 @@
       }
 
       .print-card:hover {
-        border-color: #a1a1aa;
+        border-color: #93c5fd;
         background-color: #ffffff;
         transform: translateY(-1px);
       }
 
       .print-card-active {
         border: 2px solid #2563eb;
-        background-color: #f8fbff;
-        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+        background-color: #eff6ff;
+        box-shadow: 0 8px 20px rgba(37, 99, 235, 0.12);
       }
 
       .print-badge {
@@ -460,7 +448,6 @@
         }
       }
 
-      /* Gambar kaos diperbesar sedikit pada tampilan normal di HP */
       .stage-svg-wrapper {
         max-width: 270px;
       }
@@ -490,7 +477,7 @@
           width: auto;
           z-index: 35;
           border-radius: 1.2rem;
-          border-color: rgba(24, 24, 27, 0.16);
+          border-color: rgba(37, 99, 235, 0.25);
           background-color: rgba(255, 255, 255, 0.97);
           backdrop-filter: blur(10px);
           -webkit-backdrop-filter: blur(10px);
@@ -511,7 +498,6 @@
           }
         }
 
-        /* Kolom gambar kaos diperbesar menjadi 134px */
         #tee-stage.mobile-stage-floating #stage-top-panel {
           padding: 0.55rem 0.65rem;
           display: grid;
@@ -531,7 +517,6 @@
           gap: 0.25rem;
         }
 
-        /* Baris 1: Depan & Belakang | Baris 2: Lengan Ka & Lengan Ki */
         #tee-stage.mobile-stage-floating #stage-view-pills {
           grid-area: views;
           margin-bottom: 0;
@@ -602,7 +587,7 @@
       <div class="mb-4 sm:mb-5 relative z-20">
         <a
           href="index.html#produk"
-          class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold bg-white hover:bg-[#18181b] text-zinc-900 hover:text-white px-4 py-2 rounded-full border border-[#e4e5e0] shadow-xs transition duration-200"
+          class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold bg-white hover:bg-[#eff6ff] text-zinc-900 hover:text-[#2563eb] px-4 py-2 rounded-full border border-[#e4e5e0] hover:border-[#2563eb] shadow-xs transition duration-200"
         >
           <i data-lucide="arrow-left" class="icon-sm"></i>
           <span>Kembali</span>
@@ -629,7 +614,7 @@
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <span
                     id="active-cut-label"
-                    class="font-bold text-white bg-[#18181b] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full tracking-wide shadow-xs text-[10.5px] sm:text-xs"
+                    class="font-bold text-[#1d4ed8] bg-[#eff6ff] border border-[#2563eb] px-2.5 sm:px-3 py-0.5 sm:py-1 rounded-full tracking-wide shadow-2xs text-[10.5px] sm:text-xs"
                   >
                     Reguler • L. Pendek
                   </span>
@@ -669,7 +654,7 @@
                     type="button"
                     id="toggle-floating-detail-btn"
                     onclick="toggleMobileFloatingDetail()"
-                    class="hidden items-center gap-1 px-2 py-0.5 rounded-full bg-zinc-100 hover:bg-zinc-200 text-zinc-800 border border-zinc-300 text-[10px] font-extrabold cursor-pointer"
+                    class="hidden items-center gap-1 px-2 py-0.5 rounded-full bg-blue-50 hover:bg-blue-100 text-[#1d4ed8] border border-blue-300 text-[10px] font-extrabold cursor-pointer"
                   >
                     <span id="floating-detail-btn-text">Chart</span>
                     <i
@@ -1178,11 +1163,11 @@
             <h1
               class="text-lg sm:text-2xl lg:text-3xl font-extrabold text-zinc-900 leading-snug"
             >
-              Pilih Model, Bahan, Warna, Sablon &amp; Jumlah
+              Pilih Bahan, Warna, Sablon &amp; Jumlah
             </h1>
           </div>
 
-          <!-- 1. Potongan, Panjang Lengan & Tabel Price List Bahan -->
+          <!-- 1. Panjang Lengan & Tabel Price List Bahan (Model Reguler) -->
           <div
             class="bg-white rounded-2xl border border-[#e4e5e0] p-4 sm:p-6 shadow-xs space-y-4"
           >
@@ -1192,110 +1177,86 @@
               >
                 <div class="flex items-center gap-2.5">
                   <span
-                    class="w-6 h-6 rounded-full bg-[#18181b] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
+                    class="w-6 h-6 rounded-full bg-[#2563eb] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
                   >
                     1
                   </span>
                   <h2 class="text-sm sm:text-base font-extrabold text-zinc-900">
-                    Potongan, Lengan &amp; Price List Bahan
+                    Panjang Lengan &amp; Price List Bahan (Reguler)
                   </h2>
                 </div>
                 <span
-                  class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-full bg-zinc-100 text-zinc-700"
+                  class="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-full bg-blue-50 text-[#1d4ed8] border border-blue-200/80"
                 >
                   <i data-lucide="shirt" class="icon-xs text-[#2563eb]"></i>
                   <span>Lengan Panjang +Rp 5.000</span>
                 </span>
               </div>
 
-              <!-- Pilihan Potongan -->
-              <div class="grid grid-cols-3 gap-2 sm:gap-2.5">
-                <button
-                  type="button"
-                  data-cut="reguler"
-                  onclick="setCut('reguler')"
-                  class="cut-pill cut-pill-active py-2.5 px-2.5 sm:px-3 rounded-xl border border-[#e4e5e0] text-xs sm:text-sm font-bold cursor-pointer flex flex-col items-center justify-center"
+              <!-- Pilihan Panjang Lengan -->
+              <div>
+                <div
+                  class="flex flex-wrap items-center justify-between gap-1 mb-2.5"
                 >
-                  <span>Reguler</span>
-                  <span class="text-[11px] font-medium opacity-75">
-                    Mulai 50rb
-                  </span>
-                </button>
-                <button
-                  type="button"
-                  data-cut="oversize"
-                  onclick="setCut('oversize')"
-                  class="cut-pill py-2.5 px-2.5 sm:px-3 rounded-xl border border-[#e4e5e0] bg-[#fafaf8] hover:bg-white text-zinc-800 text-xs sm:text-sm font-bold cursor-pointer flex flex-col items-center justify-center"
-                >
-                  <span>Oversize</span>
-                  <span class="text-[11px] font-medium opacity-75">
-                    Mulai 60rb
-                  </span>
-                </button>
-                <button
-                  type="button"
-                  data-cut="boxy"
-                  onclick="setCut('boxy')"
-                  class="cut-pill py-2.5 px-2.5 sm:px-3 rounded-xl border border-[#e4e5e0] bg-[#fafaf8] hover:bg-white text-zinc-800 text-xs sm:text-sm font-bold cursor-pointer flex flex-col items-center justify-center"
-                >
-                  <span>Boxy</span>
-                  <span class="text-[11px] font-medium opacity-75">
-                    Mulai 58rb
-                  </span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Pilihan Panjang Lengan (DIPINDAH TEPAT DI BAWAH JENIS POTONGAN) -->
-            <div class="pt-3.5 border-t border-[#ecece8]">
-              <div
-                class="flex flex-wrap items-center justify-between gap-1 mb-2.5"
-              >
-                <span
-                  class="text-[11px] font-bold uppercase tracking-wider text-zinc-600"
-                >
-                  Panjang Lengan (Varian Aktif)
-                </span>
-                <span class="text-[11px] font-medium text-zinc-500">
-                  Bisa campur pendek &amp; panjang di Langkah 4
-                </span>
-              </div>
-              <div class="grid grid-cols-2 gap-2.5">
-                <button
-                  type="button"
-                  data-sleeve="pendek"
-                  onclick="setSleeve('pendek')"
-                  class="sleeve-pill sleeve-pill-active py-2.5 px-3 rounded-xl border border-[#e4e5e0] text-xs sm:text-sm font-bold flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <i data-lucide="shirt" class="icon-sm"></i>
-                  <span>Lengan Pendek</span>
-                </button>
-                <button
-                  type="button"
-                  data-sleeve="panjang"
-                  onclick="setSleeve('panjang')"
-                  class="sleeve-pill py-2.5 px-3 rounded-xl border border-[#e4e5e0] bg-[#fafaf8] hover:bg-white text-zinc-800 text-xs sm:text-sm font-bold flex items-center justify-center gap-1.5 cursor-pointer"
-                >
-                  <i data-lucide="shirt" class="icon-sm"></i>
-                  <span>Lengan Panjang</span>
                   <span
-                    class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-blue-500/15 text-[#2563eb]"
+                    class="text-[11px] font-bold uppercase tracking-wider text-zinc-600"
                   >
-                    +5rb
+                    Panjang Lengan (Varian Aktif)
                   </span>
-                </button>
+                  <span class="text-[11px] font-medium text-zinc-500">
+                    Bisa campur pendek &amp; panjang di Langkah 4
+                  </span>
+                </div>
+                <div class="grid grid-cols-2 gap-2.5">
+                  <button
+                    type="button"
+                    data-sleeve="pendek"
+                    onclick="setSleeve('pendek')"
+                    class="sleeve-pill sleeve-pill-active py-2.5 px-3 rounded-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 cursor-pointer"
+                  >
+                    <span class="sleeve-pill-icon-box">
+                      <i data-lucide="shirt" class="icon-sm"></i>
+                    </span>
+                    <div class="text-left min-w-0">
+                      <div class="font-extrabold text-zinc-900 leading-tight">
+                        Lengan Pendek
+                      </div>
+                      <div class="text-[10.5px] font-semibold text-[#2563eb]">
+                        Potongan Reguler
+                      </div>
+                    </div>
+                  </button>
+                  <button
+                    type="button"
+                    data-sleeve="panjang"
+                    onclick="setSleeve('panjang')"
+                    class="sleeve-pill py-2.5 px-3 rounded-2xl text-xs sm:text-sm font-bold flex items-center gap-2.5 cursor-pointer"
+                  >
+                    <span class="sleeve-pill-icon-box">
+                      <i data-lucide="shirt" class="icon-sm"></i>
+                    </span>
+                    <div class="text-left min-w-0">
+                      <div class="font-extrabold text-zinc-900 leading-tight">
+                        Lengan Panjang
+                      </div>
+                      <div class="text-[10.5px] font-semibold text-[#2563eb]">
+                        Tambahan +5rb
+                      </div>
+                    </div>
+                  </button>
+                </div>
               </div>
             </div>
 
-            <!-- TABEL PRICE LIST MINIMALIS & PROFESIONAL (TANPA SCROLL SAMPING DI HP) -->
+            <!-- TABEL PRICE LIST MINIMALIS & PROFESIONAL (MODEL REGULER) -->
             <div class="pt-3.5 border-t border-[#ecece8] space-y-2.5">
               <div class="flex flex-wrap items-center justify-between gap-1.5">
                 <span class="text-xs font-bold text-zinc-800">
-                  Price List Kaos Sablon (Tap harga untuk pilih)
+                  Price List Kaos Sablon (Tap harga untuk pilih bahan)
                 </span>
                 <span
                   id="fabric-cut-indicator"
-                  class="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-[#1d4ed8]"
+                  class="inline-flex items-center gap-1 text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-[#1d4ed8] border border-blue-200/70"
                 >
                   Reguler • Cotton Combed 24s
                 </span>
@@ -1307,10 +1268,8 @@
                     <tr>
                       <th class="text-left">Jenis Bahan</th>
                       <th id="th-cut-reguler" class="text-right col-cut-active">
-                        Reguler
+                        Harga Reguler
                       </th>
-                      <th id="th-cut-boxy" class="text-right">Boxy</th>
-                      <th id="th-cut-oversize" class="text-right">Oversize</th>
                     </tr>
                   </thead>
                   <tbody id="pricelist-table-body"></tbody>
@@ -1332,7 +1291,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2.5">
               <div class="flex items-center gap-2.5">
                 <span
-                  class="w-6 h-6 rounded-full bg-[#18181b] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
+                  class="w-6 h-6 rounded-full bg-[#2563eb] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
                 >
                   2
                 </span>
@@ -1376,42 +1335,42 @@
               <button
                 type="button"
                 data-filter="all"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#18181b] text-white cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#eff6ff] text-[#1d4ed8] border-2 border-[#2563eb] cursor-pointer"
               >
                 Semua (36)
               </button>
               <button
                 type="button"
                 data-filter="netral"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer"
               >
                 Netral
               </button>
               <button
                 type="button"
                 data-filter="biru"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer"
               >
                 Biru
               </button>
               <button
                 type="button"
                 data-filter="hijau"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer"
               >
                 Hijau
               </button>
               <button
                 type="button"
                 data-filter="earth"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer"
               >
                 Earth
               </button>
               <button
                 type="button"
                 data-filter="cerah"
-                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer"
+                class="filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer"
               >
                 Merah &amp; Cerah
               </button>
@@ -1431,7 +1390,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2.5">
                 <span
-                  class="w-6 h-6 rounded-full bg-[#18181b] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
+                  class="w-6 h-6 rounded-full bg-[#2563eb] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
                 >
                   3
                 </span>
@@ -1596,7 +1555,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex items-center gap-2.5">
                 <span
-                  class="w-6 h-6 rounded-full bg-[#18181b] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
+                  class="w-6 h-6 rounded-full bg-[#2563eb] text-white text-xs font-extrabold flex items-center justify-center shrink-0"
                 >
                   4
                 </span>
@@ -1613,12 +1572,12 @@
 
               <!-- Total Keseluruhan Badge -->
               <div
-                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#18181b] text-white text-xs font-extrabold tracking-wide shadow-2xs"
+                class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#eff6ff] text-[#1d4ed8] border border-blue-200 text-xs font-extrabold tracking-wide shadow-2xs"
               >
-                <i data-lucide="package" class="icon-xs text-[#60a5fa]"></i>
+                <i data-lucide="package" class="icon-xs text-[#2563eb]"></i>
                 <span>
                   Total Order:
-                  <span id="total-qty-text" class="text-[#60a5fa]">0</span> pcs
+                  <span id="total-qty-text" class="text-[#2563eb]">0</span> pcs
                 </span>
               </div>
             </div>
@@ -1705,7 +1664,7 @@
               </div>
             </div>
 
-            <!-- Stage Visual Tumpukan Kaos Lipat 3D (3 kolom di HP agar besar & bisa di-tap +1) -->
+            <!-- Stage Visual Tumpukan Kaos Lipat 3D -->
             <div
               class="stack-stage-surface rounded-2xl border border-[#e5e2d9] px-2.5 sm:px-4 pt-3 sm:pt-4 pb-3 sm:pb-5 shadow-inner overflow-hidden"
             >
@@ -1721,7 +1680,7 @@
               ></div>
             </div>
 
-            <!-- Kontrol Input Angka & Tombol +/- (Ramah Jempol di HP) -->
+            <!-- Kontrol Input Angka & Tombol +/- -->
             <div class="space-y-2.5">
               <div
                 class="flex flex-col sm:flex-row sm:items-center justify-between gap-1.5"

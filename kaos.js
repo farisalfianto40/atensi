@@ -7,7 +7,7 @@ function refreshIcons() {
   }
 }
 
-// ================= DATA PRICE LIST BAHAN & POTONGAN =================
+// ================= DATA PRICE LIST BAHAN (MODEL REGULER) =================
 const LONG_SLEEVE_EXTRA = 5000;
 
 const SIZE_SURCHARGE = {
@@ -31,8 +31,6 @@ const fabricCatalog = [
     shortName: "PE Double Knit",
     prices: {
       reguler: 50000,
-      boxy: 58000,
-      oversize: 60000,
     },
   },
   {
@@ -41,8 +39,6 @@ const fabricCatalog = [
     shortName: "Combed 30s",
     prices: {
       reguler: 65000,
-      boxy: 73000,
-      oversize: 75000,
     },
   },
   {
@@ -51,8 +47,6 @@ const fabricCatalog = [
     shortName: "Combed 24s",
     prices: {
       reguler: 70000,
-      boxy: 78000,
-      oversize: 80000,
     },
   },
   {
@@ -61,8 +55,6 @@ const fabricCatalog = [
     shortName: "Combed 20s",
     prices: {
       reguler: 75000,
-      boxy: 83000,
-      oversize: 85000,
     },
   },
 ];
@@ -128,128 +120,6 @@ const cuts = {
     chestRight: { x: 104, y: 76 },
     centerX: 150,
     chestTopY: 74,
-  },
-  oversize: {
-    label: "Oversize",
-    pendek: {
-      body: "M114 34 L56 52 L4 124 L42 148 L60 116 L60 282 L240 282 L240 116 L258 148 L296 124 L244 52 L186 34 Q150 62 114 34 Z",
-      bodyBack:
-        "M114 34 L56 52 L4 124 L42 148 L60 116 L60 282 L240 282 L240 116 L258 148 L296 124 L244 52 L186 34 Q150 43 114 34 Z",
-      armholeL: "M56 52 Q64 86 60 116",
-      armholeR: "M244 52 Q236 86 240 116",
-      creaseL: "M63 116 L76 130",
-      creaseR: "M237 116 L224 130",
-      sleeveL: "M9 119 L46 142",
-      sleeveR: "M291 119 L254 142",
-      sleeveRAnchor: { x: 36, y: 94, rot: 43 },
-      sleeveLAnchor: { x: 264, y: 94, rot: -43 },
-      sizes: [
-        { size: "S", p: 68, l: 52, pl: 22 },
-        { size: "M", p: 71, l: 55, pl: 23 },
-        { size: "L", p: 74, l: 58, pl: 24 },
-        { size: "XL", p: 77, l: 61, pl: 25 },
-        { size: "2XL", p: 80, l: 64, pl: 26 },
-        { size: "3XL", p: 82, l: 67, pl: 27 },
-        { size: "4XL", p: 84, l: 70, pl: 28 },
-        { size: "5XL", p: 86, l: 73, pl: 29 },
-      ],
-    },
-    panjang: {
-      body: "M114 34 L56 52 L-12 174 L17 190 L60 120 L60 282 L240 282 L240 120 L283 190 L312 174 L244 52 L186 34 Q150 62 114 34 Z",
-      bodyBack:
-        "M114 34 L56 52 L-12 174 L17 190 L60 120 L60 282 L240 282 L240 120 L283 190 L312 174 L244 52 L186 34 Q150 43 114 34 Z",
-      armholeL: "M56 52 Q64 88 60 120",
-      armholeR: "M244 52 Q236 88 240 120",
-      creaseL: "M63 120 L76 133",
-      creaseR: "M237 120 L224 133",
-      sleeveL: "M-6.5 164.5 L22.5 180.5",
-      sleeveR: "M306.5 164.5 L277.5 180.5",
-      cuffL: "M-8 167 L21 183 L17 190 L-12 174 Z",
-      cuffR: "M308 167 L279 183 L283 190 L312 174 Z",
-      sleeveRAnchor: { x: 28, y: 120, rot: 43 },
-      sleeveLAnchor: { x: 272, y: 120, rot: -43 },
-      sizes: [
-        { size: "S", p: 68, l: 52, pl: 58 },
-        { size: "M", p: 71, l: 55, pl: 60 },
-        { size: "L", p: 74, l: 58, pl: 62 },
-        { size: "XL", p: 77, l: 61, pl: 64 },
-        { size: "2XL", p: 80, l: 64, pl: 66 },
-        { size: "3XL", p: 82, l: 67, pl: 67 },
-        { size: "4XL", p: 84, l: 70, pl: 68 },
-        { size: "5XL", p: 86, l: 73, pl: 69 },
-      ],
-    },
-    shoulderL: "M114 35 L57 52",
-    shoulderR: "M186 35 L243 52",
-    hemX1: 62,
-    hemX2: 238,
-    hemTopY: 271,
-    hemBotY: 275,
-    chestLeft: { x: 174, y: 80 },
-    chestRight: { x: 96, y: 80 },
-    centerX: 150,
-    chestTopY: 76,
-  },
-  boxy: {
-    label: "Boxy",
-    pendek: {
-      body: "M114 34 L52 50 L6 116 L42 138 L56 110 L56 246 L244 246 L244 110 L258 138 L294 116 L248 50 L186 34 Q150 61 114 34 Z",
-      bodyBack:
-        "M114 34 L52 50 L6 116 L42 138 L56 110 L56 246 L244 246 L244 110 L258 138 L294 116 L248 50 L186 34 Q150 43 114 34 Z",
-      armholeL: "M52 50 Q60 82 56 110",
-      armholeR: "M248 50 Q240 82 244 110",
-      creaseL: "M59 110 L72 123",
-      creaseR: "M241 110 L228 123",
-      sleeveL: "M11 111 L46 132",
-      sleeveR: "M289 111 L254 132",
-      sleeveRAnchor: { x: 35, y: 90, rot: 43 },
-      sleeveLAnchor: { x: 265, y: 90, rot: -43 },
-      sizes: [
-        { size: "S", p: 63, l: 53, pl: 20 },
-        { size: "M", p: 66, l: 56, pl: 21 },
-        { size: "L", p: 69, l: 59, pl: 22 },
-        { size: "XL", p: 72, l: 62, pl: 23 },
-        { size: "2XL", p: 75, l: 65, pl: 24 },
-        { size: "3XL", p: 77, l: 68, pl: 25 },
-        { size: "4XL", p: 79, l: 71, pl: 26 },
-        { size: "5XL", p: 81, l: 74, pl: 27 },
-      ],
-    },
-    panjang: {
-      body: "M114 34 L52 50 L-10 166 L18 181 L56 114 L56 246 L244 246 L244 114 L282 181 L310 166 L248 50 L186 34 Q150 61 114 34 Z",
-      bodyBack:
-        "M114 34 L52 50 L-10 166 L18 181 L56 114 L56 246 L244 246 L244 114 L282 181 L310 166 L248 50 L186 34 Q150 43 114 34 Z",
-      armholeL: "M52 50 Q60 84 56 114",
-      armholeR: "M248 50 Q240 84 244 114",
-      creaseL: "M59 114 L72 126",
-      creaseR: "M241 114 L228 126",
-      sleeveL: "M-5 156.5 L23 171.5",
-      sleeveR: "M305 156.5 L277 171.5",
-      cuffL: "M-6.2 159 L21.8 174 L18 181 L-10 166 Z",
-      cuffR: "M306.2 159 L278.2 174 L282 181 L310 166 Z",
-      sleeveRAnchor: { x: 28, y: 114, rot: 43 },
-      sleeveLAnchor: { x: 272, y: 114, rot: -43 },
-      sizes: [
-        { size: "S", p: 63, l: 53, pl: 55 },
-        { size: "M", p: 66, l: 56, pl: 57 },
-        { size: "L", p: 69, l: 59, pl: 59 },
-        { size: "XL", p: 72, l: 62, pl: 61 },
-        { size: "2XL", p: 75, l: 65, pl: 63 },
-        { size: "3XL", p: 77, l: 68, pl: 64 },
-        { size: "4XL", p: 79, l: 71, pl: 65 },
-        { size: "5XL", p: 81, l: 74, pl: 66 },
-      ],
-    },
-    shoulderL: "M114 35 L53 50",
-    shoulderR: "M186 35 L247 50",
-    hemX1: 58,
-    hemX2: 242,
-    hemTopY: 235,
-    hemBotY: 239,
-    chestLeft: { x: 175, y: 76 },
-    chestRight: { x: 95, y: 76 },
-    centerX: 150,
-    chestTopY: 72,
   },
 };
 
@@ -587,7 +457,7 @@ const palette = [
   { name: "Lilac Pastel", hex: "#c4b5fd", cat: "cerah" },
 ];
 
-let selectedCut = "reguler";
+const selectedCut = "reguler";
 let selectedFabricId = "combed-24s";
 let selectedSleeve = "pendek";
 let selectedColor = palette[0];
@@ -601,7 +471,6 @@ let isSleeveZoomed = false;
 
 let isMobileFloatingActive = false;
 let isMobileFloatingDetailExpanded = false;
-let cachedStageExpandedHeight = 0;
 
 const customDesigns = {
   depan: null,
@@ -660,7 +529,7 @@ function getSelectedFabric() {
 
 function getVariantBaseUnitPrice(variant) {
   const fabric = getSelectedFabric();
-  const basePrice = fabric.prices[selectedCut] || fabric.prices.reguler;
+  const basePrice = fabric.prices.reguler;
   const sleeveAddon = variant.sleeve === "panjang" ? LONG_SLEEVE_EXTRA : 0;
   return basePrice + sleeveAddon;
 }
@@ -852,13 +721,9 @@ function getLuminance(hex) {
   return 0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255);
 }
 
-// ================= RENDER TABEL PRICE LIST RESPONSIF (TANPA SCROLL SAMPING DI HP) =================
-function selectFabricAndCut(fabricId, cutKey) {
+// ================= RENDER TABEL PRICE LIST BAHAN (MODEL REGULER) =================
+function selectFabric(fabricId) {
   selectedFabricId = fabricId;
-  if (cutKey && cutKey !== selectedCut) {
-    setCut(cutKey);
-    return;
-  }
   renderPriceListTable();
   renderQtyControls();
   updateOrderTotalsAndWA();
@@ -871,63 +736,31 @@ function renderPriceListTable() {
 
   const currentFab = getSelectedFabric();
   if (indicator) {
-    indicator.textContent = `${cuts[selectedCut].label} • ${currentFab.name}`;
+    indicator.textContent = `Reguler • ${currentFab.name}`;
   }
-
-  const cutCols = ["reguler", "boxy", "oversize"];
-  cutCols.forEach((colKey) => {
-    const th = document.getElementById(`th-cut-${colKey}`);
-    if (th) {
-      th.classList.toggle("col-cut-active", selectedCut === colKey);
-    }
-  });
 
   tbody.innerHTML = "";
 
   fabricCatalog.forEach((fab) => {
     const isRowSelected = fab.id === selectedFabricId;
+    const formattedNumber = Number(fab.prices.reguler || 0).toLocaleString(
+      "id-ID",
+    );
+
     const tr = document.createElement("tr");
     if (isRowSelected) {
       tr.className = "row-fabric-active";
     }
 
-    const priceCellsHTML = cutCols
-      .map((colKey) => {
-        const isCellActive = isRowSelected && selectedCut === colKey;
-        const isColHighlighted = selectedCut === colKey;
-        const formattedNumber = Number(fab.prices[colKey] || 0).toLocaleString(
-          "id-ID",
-        );
-
-        return `
-          <td class="text-right">
-            <button
-              type="button"
-              onclick="selectFabricAndCut('${fab.id}', '${colKey}')"
-              class="price-cell-btn ${
-                isCellActive
-                  ? "cell-price-active"
-                  : isColHighlighted
-                    ? "cell-col-highlight"
-                    : ""
-              }"
-            >
-              <span><span class="max-[360px]:hidden">Rp </span>${formattedNumber}</span>
-            </button>
-          </td>
-        `;
-      })
-      .join("");
-
     tr.innerHTML = `
       <td>
         <button
           type="button"
-          onclick="selectFabricAndCut('${fab.id}', null)"
-          class="flex items-center gap-1.5 sm:gap-2 text-left cursor-pointer w-full touch-manipulation"
+          onclick="selectFabric('${fab.id}')"
+          class="flex items-center gap-2 text-left cursor-pointer w-full touch-manipulation"
         >
           <span
-            class="w-3 h-3 sm:w-3.5 sm:h-3.5 rounded-full border flex items-center justify-center shrink-0 ${
+            class="w-3.5 h-3.5 rounded-full border flex items-center justify-center shrink-0 ${
               isRowSelected
                 ? "border-[#2563eb] bg-[#2563eb] text-white"
                 : "border-zinc-300 bg-white"
@@ -945,7 +778,15 @@ function renderPriceListTable() {
           </span>
         </button>
       </td>
-      ${priceCellsHTML}
+      <td class="text-right">
+        <button
+          type="button"
+          onclick="selectFabric('${fab.id}')"
+          class="price-cell-btn ${isRowSelected ? "cell-price-active" : ""}"
+        >
+          <span>Rp ${formattedNumber}</span>
+        </button>
+      </td>
     `;
     tbody.appendChild(tr);
   });
@@ -1255,7 +1096,7 @@ function renderFoldedStacks(animateDiff = true) {
         const topY = yBase - (visualLayers.length - 1) * stepY - 38;
         layersHTML += `
           <g>
-            <rect x="64" y="${topY}" width="44" height="16" rx="8" fill="#18181b" />
+            <rect x="64" y="${topY}" width="44" height="16" rx="8" fill="#2563eb" />
             <text
               x="86"
               y="${topY + 11}"
@@ -1314,7 +1155,7 @@ function renderFoldedStacks(animateDiff = true) {
   });
 }
 
-// ================= MANAJEMEN MULTI-VARIAN & ESTIMASI HARGA (RAMAH HP) =================
+// ================= MANAJEMEN MULTI-VARIAN & ESTIMASI HARGA =================
 function renderVariantManager() {
   const listEl = document.getElementById("variant-pills-list");
   const countLabel = document.getElementById("variant-count-label");
@@ -1336,22 +1177,22 @@ function renderVariantManager() {
       variant.sleeve === "panjang" ? "L. Panjang" : "L. Pendek";
 
     const pill = document.createElement("div");
-    pill.className = `flex items-center justify-between sm:inline-flex gap-2 px-3 py-2.5 sm:py-1.5 rounded-xl border text-xs font-bold transition cursor-pointer touch-manipulation ${
+    pill.className = `flex items-center justify-between sm:inline-flex gap-2 px-3 py-2.5 sm:py-1.5 rounded-xl text-xs font-bold transition cursor-pointer touch-manipulation ${
       isActive
-        ? "bg-[#18181b] text-white border-[#18181b] shadow-xs"
-        : "bg-white text-zinc-800 border-[#e4e5e0] hover:border-zinc-400"
+        ? "bg-[#eff6ff] text-[#18181b] border-2 border-[#2563eb] shadow-xs"
+        : "bg-white text-zinc-800 border border-[#e4e5e0] hover:border-blue-300"
     }`;
     pill.onclick = () => selectOrderVariant(variant.id);
 
     pill.innerHTML = `
       <div class="flex items-center gap-2 min-w-0">
         <span
-          class="w-4 h-4 sm:w-3.5 sm:h-3.5 rounded-full border border-white/40 shrink-0"
+          class="w-4 h-4 sm:w-3.5 sm:h-3.5 rounded-full border border-black/20 shrink-0"
           style="background-color: ${variant.color.hex}"
         ></span>
         <span class="truncate">#${index + 1} ${variant.color.name}</span>
         <span class="text-[10px] px-1.5 py-0.5 rounded-md shrink-0 ${
-          isActive ? "bg-white/15 text-[#93c5fd]" : "bg-[#f1f2ee] text-zinc-600"
+          isActive ? "bg-blue-100 text-[#1d4ed8]" : "bg-[#f1f2ee] text-zinc-600"
         }">
           ${sleeveShort}
         </span>
@@ -1363,7 +1204,7 @@ function renderVariantManager() {
       </div>
       <div class="flex items-center gap-2 sm:gap-1.5 shrink-0">
         <span class="text-xs sm:text-[11px] font-extrabold tabular-nums ${
-          isActive ? "text-white" : "text-zinc-900"
+          isActive ? "text-[#2563eb]" : "text-zinc-900"
         }">
           ${subtotal} pcs
         </span>
@@ -1376,7 +1217,7 @@ function renderVariantManager() {
                 aria-label="Hapus varian ${variant.color.name}"
                 class="ml-0.5 w-7 h-7 sm:w-5 sm:h-5 rounded-full inline-flex items-center justify-center ${
                   isActive
-                    ? "bg-white/20 hover:bg-red-500 text-white"
+                    ? "bg-blue-100 hover:bg-red-500 text-[#1d4ed8] hover:text-white"
                     : "bg-zinc-100 hover:bg-red-100 text-zinc-500 hover:text-red-600"
                 } transition cursor-pointer touch-manipulation"
               ><i data-lucide="x" class="icon-xs"></i></button>`
@@ -1622,7 +1463,7 @@ function buildWhatsAppMessageText() {
 
   return [
     "Halo Atensi Konveksi, saya mau kirim Spesifikasi Order & konsultasi desain kaos custom:",
-    `• Potongan: ${cuts[selectedCut].label}`,
+    `• Model Potongan: Reguler`,
     `• Jenis Bahan: ${fabric.name}`,
     `• Sablon Depan: ${formatSideWA("depan")}`,
     `• Sablon Belakang: ${formatSideWA("belakang")}`,
@@ -1693,7 +1534,7 @@ function updateOrderTotalsAndWA() {
 
   // ================= PERHITUNGAN ESTIMASI HARGA =================
   document.getElementById("est-spec-badge").textContent =
-    `${cuts[selectedCut].label} • ${fabric.name}`;
+    `Reguler • ${fabric.name}`;
 
   const breakdownList = document.getElementById("est-breakdown-list");
   breakdownList.innerHTML = "";
@@ -1885,7 +1726,7 @@ function renderDesignSlots() {
     const card = document.createElement("div");
     card.className = `rounded-xl border p-2.5 flex flex-col justify-between gap-2 transition ${
       isCurrentSide
-        ? "bg-white border-[#2563eb] ring-2 ring-blue-500/20 shadow-xs"
+        ? "bg-white border-2 border-[#2563eb] shadow-xs"
         : "bg-white border-blue-200/80 hover:border-blue-400"
     }`;
 
@@ -2508,36 +2349,6 @@ function setSleeve(sleeveKey) {
   pulseFloatingStageFeedback();
 }
 
-function setCut(cutKey) {
-  selectedCut = cutKey;
-  const c = cuts[cutKey];
-
-  document.querySelectorAll(".cut-pill").forEach((el) => {
-    el.classList.toggle("cut-pill-active", el.dataset.cut === cutKey);
-  });
-
-  document.getElementById("seam-shoulder-l").setAttribute("d", c.shoulderL);
-  document.getElementById("seam-shoulder-r").setAttribute("d", c.shoulderR);
-
-  const hemTop = document.getElementById("tee-hem-top");
-  hemTop.setAttribute("x1", c.hemX1);
-  hemTop.setAttribute("x2", c.hemX2);
-  hemTop.setAttribute("y1", c.hemTopY);
-  hemTop.setAttribute("y2", c.hemTopY);
-
-  const hemBot = document.getElementById("tee-hem-bottom");
-  hemBot.setAttribute("x1", c.hemX1);
-  hemBot.setAttribute("x2", c.hemX2);
-  hemBot.setAttribute("y1", c.hemBotY);
-  hemBot.setAttribute("y2", c.hemBotY);
-
-  renderPriceListTable();
-  applySleeveToMockup(selectedSleeve, true);
-  renderQtyControls();
-  updateOrderTotalsAndWA();
-  pulseFloatingStageFeedback();
-}
-
 function applyColorToMockup(item, animate = true) {
   selectedColor = item;
   const dark = isDark(item.hex);
@@ -2659,7 +2470,7 @@ function renderPalette() {
         <button
           type="button"
           onclick="clearColorSearch()"
-          class="inline-flex items-center gap-1 text-[11px] font-bold px-3 py-1 rounded-full bg-zinc-900 text-white cursor-pointer"
+          class="inline-flex items-center gap-1 text-[11px] font-bold px-3 py-1 rounded-full bg-[#2563eb] text-white cursor-pointer"
         >
           <span>Tampilkan Semua Warna</span>
         </button>
@@ -2691,7 +2502,7 @@ function renderPalette() {
         }
       </span>
       <span class="text-xs font-bold leading-tight truncate ${
-        active ? "text-zinc-950" : "text-zinc-700"
+        active ? "text-[#1d4ed8]" : "text-zinc-700"
       }">
         ${item.name}
       </span>
@@ -2711,8 +2522,8 @@ document.querySelectorAll(".filter-btn").forEach((btn) => {
     document.querySelectorAll(".filter-btn").forEach((el) => {
       const active = el === btn;
       el.className = active
-        ? "filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#18181b] text-white cursor-pointer"
-        : "filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 hover:bg-[#e4e5e0] cursor-pointer";
+        ? "filter-btn px-3 py-1.5 rounded-full text-xs font-bold bg-[#eff6ff] text-[#1d4ed8] border-2 border-[#2563eb] cursor-pointer"
+        : "filter-btn px-3 py-1.5 rounded-full text-xs font-semibold bg-[#f1f2ee] text-zinc-700 border border-transparent hover:bg-[#e4e5e0] cursor-pointer";
     });
     renderPalette();
   };
@@ -3193,9 +3004,9 @@ async function generateVisualSpecCardImage() {
   ctx.font = "800 15px system-ui, -apple-system, sans-serif";
   ctx.fillText("2. SPESIFIKASI MODEL & BAHAN", 68, curY + 34);
 
-  const baseRegPrice = fabric.prices[selectedCut] || fabric.prices.reguler;
+  const baseRegPrice = fabric.prices.reguler;
   const leftRows = [
-    ["Model Potongan", cuts[selectedCut].label],
+    ["Model Potongan", "Reguler"],
     ["Jenis Bahan", fabric.name],
     ["Harga Dasar Kain", `${formatRupiah(baseRegPrice)} / pcs`],
     ["Ketentuan Lengan", "Pendek (Standar) / Panjang (+5rb)"],
